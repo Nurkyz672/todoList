@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Todo List</h1>
+      <p class="subtitle">Добавляйте задачи, отмечайте выполненные и удаляйте ненужные</p>
+    </header>
+
+    <form class="todo-form" id="todoForm">
+      <input
+        type="text"
+        id="todoInput"
+        class="todo-input"
+        placeholder="Новая задача..."
+        autocomplete="off"
+        maxlength="200"
+        required
+      >
+      <button type="submit" class="btn btn-add">Добавить</button>
+    </form>
+
+    <div class="stats" id="stats">
+      <span id="activeCount">0 активных</span>
+      <span id="completedCount">0 выполнено</span>
+    </div>
+
+    <ul class="todo-list" id="todoList"></ul>
+
+    <p class="empty-message" id="emptyMessage">Список пуст. Добавьте первую задачу!</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
